@@ -1,3 +1,5 @@
+
+
 # v-audio-player
 [![NPM version](https://img.shields.io/npm/v/v-audio-player.svg)](https://www.npmjs.com/package/v-audio-player)
 [![npm download](https://img.shields.io/npm/dt/v-audio-player.svg?style=flat-square)](https://www.npmjs.com/package/v-audio-player)
@@ -110,7 +112,7 @@ export default {
 | :------- | :---------------------- |
 |  this.$refs.audio.play()   | 播放音频 |
 |  this.$refs.audio.pause()  | 暂停音频 |
-| this.$refs.audio.volume() | 获取或设置音频的音量，设置时的值范围是：0~1 |
+| this.$refs.audio.volume(ratio) | 获取或设置音频的音量，设置时的值范围是：0~1 |
 | this.$refs.audio.seek(seconds)  | 跳到指定时间开始播放，单位：秒 |
 |  this.$refs.audio.currentSrc()  | 获取当前播放的音频url |
 |   this.$refs.audio.duration()  | 获取当前音频的时长，单位：秒 |
